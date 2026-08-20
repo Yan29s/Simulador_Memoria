@@ -21,11 +21,11 @@ Este proyecto es un programa en Java que simula cómo un Sistema Operativo admin
 
 ### 1. Procesos corriendo y cola de espera activa
 Aquí se ve cuando la memoria se llena y los procesos empiezan a quedarse formados en la cola de espera:
-![alt text](image-1.png)
+![procesos en cola](image-1.png)
 
 ### 2. Liberación de RAM y entrada de nuevos procesos
 Aquí se nota cuando un proceso finaliza, la RAM disponible aumenta y el proceso en cola entra a ejecutarse automáticamente:
-![alt text](image-2.png)
-![alt text](image-3.png)
+![Liberación de memoria](image-2.png)
+![Liberación de memoria](image-3.png)
 
 Autor: Abner Obed Yancoba Secay
